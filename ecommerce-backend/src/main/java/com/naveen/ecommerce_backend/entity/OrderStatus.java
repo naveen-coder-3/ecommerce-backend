@@ -1,25 +1,29 @@
 package com.naveen.ecommerce_backend.entity;
 
-public enum OrderStatus {
-    PLACED,
-    CONFIRMED,
-    SHIPPED,
-    DELIVERED,
-    CANCELLED
-}
-package com.naveen.ecommerce_backend.entity;
-
 /**
- * Enum keeps order lifecycle values fixed and type-safe.
- *
- * Why enum?
- * - Prevents random typo strings in DB/API.
- * - Makes interview explanation strong: "domain-safe state model".
+ * OrderStatus represents the lifecycle of an order.
+ * Using enum ensures type safety and prevents invalid states.
  */
 public enum OrderStatus {
+
+    // Order created successfully
     PLACED,
+
+    // Seller confirmed order
     CONFIRMED,
+
+    // Order shipped to customer
     SHIPPED,
+
+    // Delivered successfully
     DELIVERED,
-    CANCELLED
+
+    // Cancelled before completion
+    CANCELLED,
+
+    // Payment or processing failed
+    FAILED,
+
+    // Returned after delivery
+    RETURNED
 }
